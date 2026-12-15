@@ -1,0 +1,3 @@
+# Core functionality on Windows, macOS, and Linux X11 uses the Python standard library + OS native libraries via ctypes.
+# Linux Wayland native /dev/uinput cursor movement requires python-evdev:
+evdev>=1.6.0; sys_platform == "linux"
